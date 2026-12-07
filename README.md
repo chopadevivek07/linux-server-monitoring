@@ -231,4 +231,8 @@ Project Repository: [Linux Server Monitoring](https://github.com/chopadevivek07/
 
 ---
 
+<<<<<<< HEAD
 ⭐ If you find this project useful, consider giving the repository a star!
+=======
+⭐ If you find this project useful, consider giving the repository a star!
+>>>>>>> 25412f9a1c64514194065225dd0e2d7846e56ce5
