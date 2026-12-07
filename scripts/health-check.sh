@@ -1,4 +1,3 @@
-
 #!/bin/bash
 
 PROJECT_DIR="$HOME/linux-server-monitoring"
